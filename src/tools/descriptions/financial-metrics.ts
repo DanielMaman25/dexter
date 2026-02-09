@@ -17,7 +17,7 @@ Intelligent meta-tool for fundamental analysis and financial metrics. Takes a na
 ## When NOT to Use
 
 - Stock prices (use financial_search)
-- SEC filings content (use financial_search)
+- SEC filings content (use browser tool to access SEC EDGAR directly)
 - Company news (use financial_search)
 - Analyst estimates (use financial_search)
 - Non-financial data (use web_search)

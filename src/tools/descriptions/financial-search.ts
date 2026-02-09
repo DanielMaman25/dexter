@@ -3,11 +3,11 @@
  * Used in the system prompt to guide the LLM on when and how to use this tool.
  */
 export const FINANCIAL_SEARCH_DESCRIPTION = `
-Intelligent meta-tool for financial data research. Takes a natural language query and automatically routes to appropriate financial data sources including stock prices, company financials, SEC filings, analyst estimates, and more.
+Intelligent meta-tool for financial data research. Takes a natural language query and automatically routes to appropriate financial data sources including stock prices, company financials, analyst estimates, and more.
 
 ## When to Use
 
-- Company facts (sector, industry, market cap, number of employees, listing date, exchange, location, weighted average shares, website)
+- Company facts (sector, industry, market cap, listing date, exchange, location, website)
 - Stock prices (current snapshots or historical data)
 - Company financials (income statements, balance sheets, cash flow statements)
 - Financial metrics (P/E ratio, market cap, EPS, dividend yield, enterprise value)
@@ -15,7 +15,6 @@ Intelligent meta-tool for financial data research. Takes a natural language quer
 - Company news and announcements
 - Insider trading activity
 - Cryptocurrency prices
-- Revenue segment breakdowns
 - Multi-company comparisons (pass the full query, it handles routing internally)
 
 ## When NOT to Use
@@ -24,6 +23,7 @@ Intelligent meta-tool for financial data research. Takes a natural language quer
 - Questions that don't require external financial data (answer directly from knowledge)
 - Non-public company information
 - Real-time trading or order execution
+- SEC filing content (use browser tool to access SEC EDGAR directly)
 
 ## Usage Notes
 
@@ -32,4 +32,5 @@ Intelligent meta-tool for financial data research. Takes a natural language quer
 - Handles ticker resolution automatically (Apple -> AAPL, Microsoft -> MSFT)
 - Handles date inference (e.g., "last quarter", "past 5 years", "YTD")
 - Returns structured JSON data with source URLs for verification
+- Data sourced from free APIs: Finnhub (quotes, metrics, news), Alpha Vantage (financials), Twelve Data (historical prices)
 `.trim();

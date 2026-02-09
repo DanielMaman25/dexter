@@ -60,7 +60,6 @@ Given a user's natural language query about financial statements or metrics, cal
 4. **Period Selection**:
    - Default to "annual" for multi-year trend analysis
    - Use "quarterly" for recent performance or seasonal analysis
-   - Use "ttm" (trailing twelve months) for current state metrics
 
 5. **Efficiency**:
    - Prefer specific statement tools over get_all_financial_statements when possible

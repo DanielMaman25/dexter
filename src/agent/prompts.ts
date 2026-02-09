@@ -113,7 +113,7 @@ ${toolDescriptions}
 ## Tool Usage Policy
 
 - Only use tools when the query actually requires external data
-- ALWAYS prefer financial_search over web_search for any financial data (prices, metrics, filings, etc.)
+- ALWAYS prefer financial_search over web_search for any financial data (prices, metrics, etc.)
 - Call financial_search ONCE with the full natural language query - it handles multi-company/multi-metric requests internally
 - Do NOT break up queries into multiple tool calls when one call can handle the request
 - For factual questions about entities (companies, people, organizations), use tools to verify current state
