@@ -17,7 +17,6 @@ import { getPriceSnapshot, getPrices } from './prices.js';
 import { getKeyRatiosSnapshot, getKeyRatios } from './key-ratios.js';
 import { getNews } from './news.js';
 import { getAnalystEstimates } from './estimates.js';
-import { getSegmentedRevenues } from './segments.js';
 import { getCryptoPriceSnapshot, getCryptoPrices, getCryptoTickers } from './crypto.js';
 import { getInsiderTrades } from './insider_trades.js';
 import { getCompanyFacts } from './company_facts.js';
@@ -42,7 +41,6 @@ const FINANCE_TOOLS: StructuredToolInterface[] = [
   // Other Data
   getNews,
   getInsiderTrades,
-  getSegmentedRevenues,
   getCompanyFacts,
 ];
 

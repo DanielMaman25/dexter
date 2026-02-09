@@ -17,7 +17,7 @@ Control a web browser to navigate websites and extract information.
 
 - Simple queries that web_search can already answer
 - Structured financial data (use financial_search instead)
-- SEC filings content (use read_filings instead)
+- SEC filings content (use SEC EDGAR website directly via browser)
 - General knowledge questions
 
 ## CRITICAL: Navigate Returns NO Content
